@@ -1,0 +1,1 @@
+Google finally will incorporate something like layoutcast in the android studio in the upcoming months, so I will not work anymore in this project.
